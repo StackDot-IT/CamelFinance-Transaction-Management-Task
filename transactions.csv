@@ -1,0 +1,7 @@
+transaction_id,username,email,plan,amount,transaction_date
+TXN-1007,john_doe,john@example.com,monthly,9.99,2026-04-10
+TXN-1008,jane_smith,jane@example.com,yearly,99.99,2026-04-11
+TXN-1009,alex_kumar,alex@example.com,monthly,9.99,2026-04-12
+TXN-10010,john_doe,john@example.com,monthly,9.99,2026-04-13
+TXN-10011,new_user_01,newuser@example.com,yearly,99.99,2026-04-14
+TXN-10012,priya_patel,priya@example.com,monthly,9.99,2026-04-14
